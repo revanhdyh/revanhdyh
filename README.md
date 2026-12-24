@@ -23,12 +23,12 @@ profesi: "Developer"
 hobi:
   - "Main gitar 🎸"
   - "Coding 💻"
-bahasa_favorit:
+bahasa favorit:
   - "JavaScript"
   - "HTML"
   - "CSS"
   - "Python"
-status_hubungan_dengan_bug: "Musuhan tapi ketemu terus 🗿"
+status hubungan dengan bug: "Musuhan tapi ketemu terus 🗿"
 motto: "Jangan takut error, takutlah kalau sudah tidak mau belajar."
 ```
 
@@ -43,6 +43,20 @@ Tapi satu hal yang pasti: **Terus belajar, terus berkembang, dan jangan berhenti
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,html,css,python,nodejs,git,github,vscode" alt="Tech Stack">
 </p>
+
+---
+
+## 📈 Statistik GitHub - Яevanhdyh
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=revanhdyh&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=revanhdyh&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=revanhdyh&layout=compact&theme=tokyonight&hide_border=true" alt="Bahasa Pemrograman Teratas">
+
+</div>
 
 ---
 
@@ -92,20 +106,6 @@ Gw mau mengucapkan terima kasih sebesar-besarnya kepada semua pihak yang sudah m
 - **Support lainnya** — Semua teman, komunitas, dan orang-orang baik yang sudah membantu, menyemangati, atau mendukung karya gw.
 
 **Tanpa kalian, perjalanan ini nggak akan terasa sama. Terima kasih sudah jadi bagian dari proses ini! ❤️**
-
----
-
-## 📈 Statistik GitHub - Яevanhdyh
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=revanhdyh&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=revanhdyh&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=revanhdyh&layout=compact&theme=tokyonight&hide_border=true" alt="Bahasa Pemrograman Teratas">
-
-</div>
 
 ---
 
