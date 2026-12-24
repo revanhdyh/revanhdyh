@@ -76,13 +76,7 @@ Python       [■■■■■■■■□□] (95%)
 ## ⭐ Project Rekomendasi - Яevanhdyh
 
 <div align="center">
-
-### 🔥 REVANHDYH BAILEYS
-
-<a href="https://github.com/revanhdyh/baileys">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=revanhdyh&repo=baileys&theme=tokyonight&hide_border=true" alt="Revanhdyh Baileys Repository">
-</a>
-
+  
 **Baileys - Яevanhdyh!**
 
 Kunjungi repository ini untuk melihat source code dan perkembangan project Baileys buatan gw.
